@@ -39,6 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+<<<<<<< HEAD
 
 # Python backend runtime and biometric data
 backend_python/.venv/
@@ -51,3 +52,5 @@ backend_python/public/uploads/*
 backend_python/model/*
 !backend_python/model/.gitkeep
 backend_python/.env
+=======
+>>>>>>> 29f609faf8e1ad540c4f85056f24b0b863f909fe
